@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    background-color: rgb(52, 117, 180);
+    height: 18vh;
+    width: 100vw;
+    position: fixed;
+}
+.logo img{
+    width:200px;
+    height:70px;
+}
+.links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding-bottom: 3px;        
+    transition: border-bottom 0.3s ease;
+}
+.links a:hover,
+.links a.active {
+    border-bottom: 2px solid white;  
+}
+.contact-btn {
+    background-color: white;
+    color: rgb(52, 117, 180);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.contact-btn:hover {
+    background-color: #e0e0e0;
+}
+.about-section {
+  width: 100%;
+  padding: 100px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.about-logo {
+  width: 260px;
+  margin-bottom: 10px;
+}
+
+.about-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ff8c2b; /* orange like screenshot */
+  margin-bottom: 40px;
+}
+
+.about-text {
+  max-width: 750px;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #444;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0 20px;
+}
+.footer {
+  width: 100%;
+  background-color: #3f78b5;   /* same blue as screenshot */
+  color: white;
+  text-align: center;
+  padding: 80px 0 40px;
+  font-family: Arial, sans-serif;
+}
+
+.footer h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.footer p {
+  font-size: 1.1rem;
+  margin: 8px 0;
+  opacity: 0.95;
+}
+
+.footer-link {
+  display: inline-block;
+  margin: 25px 0 35px;
+  color: white;
+  font-size: 1.1rem;
+  text-decoration: underline;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-socials a {
+  font-size: 2.8rem;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+  opacity: 0.8;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  padding-top: 20px;
+  font-size: 0.9rem;
+  opacity: 0.9;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+    </style>
+</head>
+<body>
+      <nav>
+        <div class="navbar">
+
+            <div class="logo">
+                <a href="./index.html">
+                    <img src="https://fruitchillpops.com/cdn/shop/files/logo.png?v=1741590877&width=300" alt="">
+                </a>
+            </div>
+
+            <div class="links">
+                <a href="./index.html" >Home</a>
+                <a href="#">Fruitchill</a>
+                <a href="#">Fruitchill Twist</a>
+                <a href="./about.html" class="active">About Us</a>
+                <a href="#">Join Us</a>
+                <a href="#">Become A Distribution Partner</a>
+                <a href="#">Exports</a>
+                 <a href="./contact.html"><button class="contact-btn">Contact Us</button></a>
+            </div>
+        </div>
+
+
+    </nav>
+
+    <section class="about-section">
+
+    <img src="https://fruitchillpops.com/cdn/shop/files/logo.png?v=1741590877&width=300" 
+         alt="GFB Logo" class="about-logo">
+
+    <h2 class="about-title">Great Foods</h2>
+
+    <div class="about-text">
+        <p>
+            "GFB Great Foods is the proud pioneer of Frozen Juice and Sweets Bars in India.
+            Our Company was established in 2009 and is based in its proprietary factory in
+            Manesar, Haryana. From there GFB supplies our delicious bars to all over the
+            country.
+        </p>
+
+        <p>
+            Our production processes are performed under strict hygiene and safety standards,
+            and 100% of our bars are manufactured with water purified by Reverse Osmosis Filters
+            (RO Water) and pasteurized for maximum purity.
+        </p>
+
+        <p>
+            The flagship of our portfolio is the iconic Fruitchill brand of frozen juice bars.
+            Prepared with real fruit pulp, Fruitchill has delighted crores of Indians since 2010.
+        </p>
+
+        <p>
+            We are deeply fond of our consumers' love for Fruitchill. It is their #1 treat at
+            the school gate when classes are finished. Once Grade 12 is done... the love for
+            Fruitchill carries on... at College, the Office and our Homes.
+        </p>
+
+        <p>
+            We, at GFB, are immensely thankful for your patronage and we are committed to
+            continuously serving and delighting you."
+        </p>
+    </div>
+
+</section>
+ <footer class="footer">
+
+    <h2>Get In Touch</h2>
+
+    <p>Plot No. 57, Sector 5, Imt Manesar Gurgaon 122050</p>
+    <p>great@greatfb.co.in</p>
+    <p>91-7042967755</p>
+
+    <a href="#" class="footer-link">Notice Of AGM</a>
+
+    <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+
+    <div class="footer-bottom">
+        © 2025, GFB Great Foods Pvt. Ltd. | Site by eMavens
+    </div>
+
+</footer>
+</body>
+</html>

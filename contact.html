@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    background-color: rgb(52, 117, 180);
+    height: 18vh;
+    width: 100vw;
+    position: fixed;
+}
+.logo img{
+    width:200px;
+    height:70px;
+}
+.links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding-bottom: 3px;        
+    transition: border-bottom 0.3s ease;
+}
+.links a:hover,
+.links a.active {
+    border-bottom: 2px solid white;  
+}
+.contact-btn {
+    background-color: white;
+    color: rgb(52, 117, 180);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.contact-btn:hover {
+    background-color: #e0e0e0;
+}
+
+.contact-section {
+  width: 100%;
+  padding: 20vh 0 70px; 
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 5%;
+}
+
+
+.contact-section h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.contact-form {
+  width: 90%;
+  max-width: 1200px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 18px 20px;
+  font-size: 1.1rem;
+  border: 2px solid #cfcfcf;
+  border-radius: 18px;
+  outline: none;
+  transition: 0.3s ease;
+  font-family: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #3f78b5;
+}
+
+.full {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.contact-btn {
+  margin-top: 35px;
+  padding: 15px 40px;
+  background-color: #3f78b5;
+  color: white;
+  border: none;
+  border-radius: 18px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-btn:hover {
+  background-color: #33639a;
+}
+.footer {
+  width: 100%;
+  background-color: #3f78b5;   /* same blue as screenshot */
+  color: white;
+  text-align: center;
+  padding: 80px 0 40px;
+  font-family: Arial, sans-serif;
+}
+
+.footer h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.footer p {
+  font-size: 1.1rem;
+  margin: 8px 0;
+  opacity: 0.95;
+}
+
+.footer-link {
+  display: inline-block;
+  margin: 25px 0 35px;
+  color: white;
+  font-size: 1.1rem;
+  text-decoration: underline;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-socials a {
+  font-size: 2.8rem;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+  opacity: 0.8;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  padding-top: 20px;
+  font-size: 0.9rem;
+  opacity: 0.9;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="navbar">
+
+            <div class="logo">
+                <a href="./index.html">
+                    <img src="https://fruitchillpops.com/cdn/shop/files/logo.png?v=1741590877&width=300" alt="">
+                </a>
+            </div>
+
+            <div class="links">
+                <a href="./index.html" >Home</a>
+                <a href="#">Fruitchill</a>
+                <a href="#">Fruitchill Twist</a>
+                <a href="./about.html">About Us</a>
+                <a href="#">Join Us</a>
+                <a href="#">Become A Distribution Partner</a>
+                <a href="#">Exports</a>
+                 <a href="./contact.html" class="active"><button class="contact-btn">Contact Us</button></a>
+            </div>
+        </div>
+
+
+    </nav>
+
+    <section class="contact-section">
+
+    <h2>Contact</h2>
+
+    <form class="contact-form">
+
+        <div class="form-row">
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email *" required>
+        </div>
+
+        <input type="text" class="full" placeholder="Phone number">
+
+        <textarea placeholder="Comment" class="full" rows="5"></textarea>
+
+        <button type="submit" class="contact-btn">Send</button>
+
+    </form>
+
+</section>
+ <footer class="footer">
+
+    <h2>Get In Touch</h2>
+
+    <p>Plot No. 57, Sector 5, Imt Manesar Gurgaon 122050</p>
+    <p>great@greatfb.co.in</p>
+    <p>91-7042967755</p>
+
+    <a href="#" class="footer-link">Notice Of AGM</a>
+
+    <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+
+    <div class="footer-bottom">
+        © 2025, GFB Great Foods Pvt. Ltd. | Site by eMavens
+    </div>
+
+</footer>
+</body>
+</html>
